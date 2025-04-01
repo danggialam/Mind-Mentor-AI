@@ -1,0 +1,59 @@
+{
+    "routers": {
+        "auth": {
+            "name": "auth_api",
+            "version": "2025-03-20T08:41:19.258000Z",
+            "disableAuth": true
+        },
+        "dashboard": {
+            "name": "dashboard",
+            "version": "2025-03-18T11:36:52",
+            "disableAuth": false
+        },
+        "subjects": {
+            "name": "subjects",
+            "disableAuth": true
+        },
+        "topics": {
+            "name": "topics",
+            "version": "2025-03-21T13:49:30.119000Z",
+            "disableAuth": true
+        },
+        "chat_sessions": {
+            "name": "chat_sessions",
+            "disableAuth": true
+        },
+        "current_section": {
+            "name": "current_section",
+            "disableAuth": true
+        },
+        "next_section": {
+            "name": "next_section",
+            "disableAuth": true
+        },
+        "handle_response": {
+            "name": "handle_response",
+            "disableAuth": true
+        },
+        "chat_history": {
+            "name": "chat_history",
+            "disableAuth": true
+        },
+        "summary": {
+            "name": "summary",
+            "disableAuth": true
+        },
+        "complete_section": {
+            "name": "complete_section",
+            "disableAuth": true
+        },
+        "users": {
+            "name": "users",
+            "disableAuth": true
+        },
+        "sections": {
+            "name": "sections",
+            "disableAuth": true
+        }
+    }
+}
