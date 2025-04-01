@@ -21,6 +21,7 @@ try:
 except ValueError:
     # Get the Firebase service account from secrets
     cred = credentials.Certificate("credentials.json")
+    print(cred)
     firebase_admin.initialize_app(cred)
 
 # Create Firestore client

@@ -7,4 +7,4 @@ backend/real_credentials.json
 backend/dev_cred.json
 backend/credentials.json
 *.docx
-node_module
+node_modules
